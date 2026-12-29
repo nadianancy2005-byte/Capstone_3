@@ -8,7 +8,6 @@ This project analyzes EmporiUm's sales performance in the Northeast region from 
 
 - Microsoft Power BI
 - Power Query
-- DAX
 - Microsoft Excel
 - Git and GitHub
 
