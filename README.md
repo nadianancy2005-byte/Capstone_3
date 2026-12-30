@@ -45,7 +45,7 @@ This project analyzes EmporiUm's sales performance in the Northeast region from 
 
 ## Video Presentation
 
-10-minute project demonstration: [Video link will be added after recording]
+10-minute project demonstration: https://youtu.be/NIV0f1vcMHw?si=q7SmmaqrzIiJxcM8
 
 ## Author
 
